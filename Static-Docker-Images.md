@@ -1,5 +1,3 @@
-# Static Analysis
-
 ## Docker Images in Use
 
 * Pescanner
