@@ -3,9 +3,8 @@
 * Configuration
 
 # Docker images
-* Docker images used
-* Docker images under development
-* Future Docker images
+* [Static Analysis](Static-Docker-Images)
+* Dynamic Analysis
 
 # How to contribute
 * Contact information
