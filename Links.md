@@ -9,3 +9,4 @@
 * [Metadefender](https://www.metadefender.com/public-api#!/about)
 * [ZeroWine](http://zerowine.sourceforge.net)
 * [Malware analysis list](https://github.com/rshipp/awesome-malware-analysis)
+* [Malcom malware communication analyzer] (https://github.com/tomchop/malcom)
